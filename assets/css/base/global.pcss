@@ -1,0 +1,86 @@
+html,
+body {
+    @apply overflow-x-hidden overflow-y-visible text-gray-700;
+}
+
+*,
+*::before,
+*::after {
+    @apply box-border;
+}
+
+* {
+    font-family: var(--main-ff), "Times New Roman", serif;
+
+    &::-webkit-scrollbar {
+        @apply w-1.5 h-1.5;
+    }
+
+    &::-webkit-scrollbar-track {
+        @apply bg-white;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background-color: var(--theme-primary);
+        @apply rounded-2xl;
+    }
+
+    &::selection {
+        background-color: var(--theme-primary);
+        @apply text-white;
+    }
+}
+
+/* Global ProgressSpinner color and sizing */
+:root {
+    /* Ensure spinners use the system orange by default */
+    --spinner-color: var(--theme-primary);
+}
+
+/* PrimeVue ProgressSpinner inherits currentColor; set it to theme orange */
+:where(.p-progress-spinner) {
+    color: var(--spinner-color) !important;
+}
+
+.container {
+    padding-inline: 15px;
+    @media (max-width: 1023px) and (min-width: 768px) {
+        max-width: 98% !important;
+    }
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:focus {
+    transition: background-color 100000000s 0s, color 100000000s 0s;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    -moz-box-shadow: 0 0 0 30px rgba(0, 0, 0, 0) inset !important;
+    -o-box-shadow: 0 0 0 30px rgba(0, 0, 0, 0) inset !important;
+    -webkit-box-shadow: 0 0 0 30px rgba(0, 0, 0, 0) inset !important;
+    box-shadow: 0 0 0 30px rgba(0, 0, 0, 0) inset !important;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+/* Date Picker Customization for ltr view */
+.p-datepicker-weekday-cell span,
+.p-datepicker-day-cell span {
+    font-family: var(--sec-ff);
+    font-size: 14px;
+}
+.p-datepicker-title {
+    font-family: var(--sec-ff);
+}

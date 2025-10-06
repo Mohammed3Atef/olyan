@@ -1,0 +1,576 @@
+{
+  "APP_NAME": "العليان",
+  "APP_CURRENCY": "ريال سعودى",
+  "APP_CURRENCY_SHORT": "ر.س",
+  "APP_Loading": "جار تحميل التطبيق برجاء الانتظار",
+  "titles": {},
+  "labels": {},
+  "placeholders": {},
+  "buttons": {},
+  "routes": {},
+  "home": "الرئيسية",
+  "about": "عن العليان",
+  "investment_opportunities": "فرص الاستثمار",
+  "who_are_we": "من نحن",
+  "contact_us": "تواصل معنا",
+  "login": "تسجيل الدخول",
+  "common": {
+    "learnMore": "اعرف المزيد",
+    "success": "نجاح",
+    "error": "خطأ",
+    "warning": "تحذير",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "retry": "إعادة المحاولة"
+  },
+  "meta": {
+    "homepage": {
+      "title": " منصة الاستثمار الذكية",
+      "description": "منصة استثمار متطورة تقدم أفضل الحلول المالية والاستثمارية للعملاء"
+    }
+  },
+  "hero": {
+    "badge": "أكبر منصة في الخليج",
+    "title": "لتقديم أفضل فرص الاستثمار",
+    "subtitle": "أوراق قيمة استثمار والتمويل والاستثمار والبيع",
+    "description": "منصة استثمار متطورة تساعدك على تحقيق أهدافك المالية بأمان وثقة",
+    "primaryButton": "ابحث عن طريقك",
+    "secondaryButton": "ابدأ معنا الآن",
+    "adTitle": "عنوان الإعلان",
+    "adDescription": "نوصي منصة الرسم والخط العربي في الوطن العربي حيث العمل في مجال التطبيقات لما لها علاقة مستمرة بتقدم الحياة",
+    "adButton": "ابدأ الآن"
+  },
+  "services": {
+    "badge": "خدماتنا",
+    "title": "أفضل فرص الاستثمار",
+    "description": "نوفر لك مجموعة متنوعة من الخدمات الاستثمارية المتطورة",
+    "viewAll": "عرض الكل",
+    "items": {
+      "trading": {
+        "title": "التداول الذكي",
+        "description": "تداول الأسهم والعملات بأدوات متقدمة"
+      },
+      "security": {
+        "title": "الأمان المتقدم",
+        "description": "حماية استثماراتك بأعلى معايير الأمان"
+      },
+      "consultation": {
+        "title": "الاستشارات المالية",
+        "description": "احصل على استشارات من خبراء الاستثمار"
+      },
+      "investment": {
+        "title": "إدارة الاستثمارات",
+        "description": "إدارة محفظتك الاستثمارية بكفاءة عالية"
+      }
+    }
+  },
+  "features": {
+    "badge": "المميزات",
+    "title": "لماذا تختار العليان؟",
+    "description": "نقدم لك أفضل التقنيات والأدوات لإدارة استثماراتك",
+    "getStarted": "ابدأ الآن",
+    "dashboard": {
+      "title": "لوحة التحكم",
+      "totalValue": "إجمالي القيمة",
+      "growth": "النمو"
+    },
+    "notifications": {
+      "success": "تم تنفيذ العملية بنجاح",
+      "time": "منذ 5 دقائق",
+      "alert": "تنبيه استثماري جديد",
+      "now": "الآن"
+    },
+    "items": {
+      "security": {
+        "title": "أمان متقدم",
+        "description": "حماية شاملة لاستثماراتك وبياناتك الشخصية"
+      },
+      "performance": {
+        "title": "أداء سريع",
+        "description": "منصة سريعة وموثوقة لتنفيذ العمليات فوراً"
+      },
+      "support": {
+        "title": "دعم 24/7",
+        "description": "فريق دعم متخصص متاح على مدار الساعة"
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "آراء العملاء",
+    "title": "ماذا يقول عملاؤنا",
+    "description": "تجارب حقيقية من عملائنا الذين حققوا نجاحاً مع منصتنا",
+    "trustedBy": "يثق بنا أكثر من 10,000 عميل",
+    "items": {
+      "testimonial1": {
+        "text": "منصة رائعة ساعدتني في تحقيق أهدافي الاستثمارية. الواجهة سهلة الاستخدام والدعم ممتاز."
+      },
+      "testimonial2": {
+        "text": "أفضل منصة استثمار استخدمتها. الأمان والشفافية في أعلى مستوياتها."
+      },
+      "testimonial3": {
+        "text": "خدمة عملاء متميزة وأدوات تحليل متطورة. أنصح بها بشدة."
+      }
+    }
+  },
+  "investment": {
+    "badge": "فرص استثمارية",
+    "title": "أحدث فرص الاستثمار",
+    "subtitle": "نوفر لك أفضل الفرص الاستثمارية المتنوعة مع أعلى معايير الأمان والشفافية لتحقيق أهدافك المالية",
+    "viewAll": "مشاهدة المزيد",
+    "cards": {
+      "card1": {
+        "title": "عنوان فرصة الاستثمار",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "مقترح نوصي به",
+        "button": "عقارات وبيع"
+      },
+      "card2": {
+        "title": "عنوان فرصة الاستثمار",
+        "description": "نوصي منصة الرسم والخط العربي في الوطن العربي حيث العمل في مجال التطبيقات لما لها علاقة مستمرة",
+        "category": "تقنية ومعلوماتية",
+        "button": "تقنية ومعلوماتية"
+      },
+      "card3": {
+        "title": "عنوان فرصة الاستثمار",
+        "description": "نوصي منصة الرسم والخط العربي في الوطن العربي حيث العمل في مجال التطبيقات لما لها علاقة مستمرة",
+        "category": "طاقة متجددة",
+        "button": "طاقة متجددة"
+      },
+      "card4": {
+        "title": "عنوان فرصة الاستثمار",
+        "description": "نوصي منصة الرسم والخط العربي في الوطن العربي حيث العمل في مجال التطبيقات لما لها علاقة مستمرة",
+        "category": "تكنولوجيا مالية",
+        "button": "تكنولوجيا مالية"
+      }
+    }
+  },
+  "suggested": {
+    "title": "فرص مقترحة",
+    "subtitle": "نقترح مستشارينا الفرص التالية للعديد من العوامل الاستثمارية",
+    "viewAll": "إدارة فرصة استثمار",
+    "cards": {
+      "card1": {
+        "title": "عنوان فرصة الاستثمار",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "فرص مقترحة",
+        "button": "عقارات وبيع"
+      },
+      "card2": {
+        "title": "عنوان فرصة الاستثمار",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "فرص مقترحة",
+        "button": "تقنية ومعلوماتية"
+      },
+      "card3": {
+        "title": "عنوان فرصة الاستثمار",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "فرص مقترحة",
+        "button": "طاقة متجددة"
+      },
+      "card4": {
+        "title": "عنوان فرصة الاستثمار",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "فرص مقترحة",
+        "button": "تكنولوجيا مالية"
+      }
+    }
+  },
+  "slider": {
+    "title": "فرص الاستثمار",
+    "subtitle": "لدا استثمارات في جميع فرص الاستثمار التي تتعامل مع هذه المجالات ونحن نقدم خدمات ومنتجات",
+    "viewAll": "ابحث عن فرص الاستثمار",
+    "cards": {
+      "card1": {
+        "title": "عنوان الخدمة",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "عنوان الخدمة",
+        "button": "عنوان الخدمة"
+      },
+      "card2": {
+        "title": "عنوان الخدمة",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "عنوان الخدمة",
+        "button": "عنوان الخدمة"
+      },
+      "card3": {
+        "title": "عنوان الخدمة",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "عنوان الخدمة",
+        "button": "عنوان الخدمة"
+      },
+      "card4": {
+        "title": "عنوان الخدمة",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "عنوان الخدمة",
+        "button": "عنوان الخدمة"
+      },
+      "card5": {
+        "title": "عنوان الخدمة",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "عنوان الخدمة",
+        "button": "عنوان الخدمة"
+      },
+      "card6": {
+        "title": "عنوان الخدمة",
+        "description": "يعرف منشعلو الرسم والطباعة هذا جيداً، في الواقع، جميع المهن التي تتعامل مع عالم الاتصالات لها علاقة مستمرة بهذه الكلمات",
+        "category": "عنوان الخدمة",
+        "button": "عنوان الخدمة"
+      }
+    }
+  },
+  "cta": {
+    "badge": "ابدأ اليوم",
+    "title": "هل أنت مستعد لبدء",
+    "highlight": "رحلة الاستثمار؟",
+    "description": "انضم إلى آلاف المستثمرين الذين يحققون أرباحاً مع منصة العليان",
+    "primaryButton": "إنشاء حساب مجاني",
+    "secondaryButton": "تحدث مع خبير",
+    "features": {
+      "feature1": "بدء مجاني",
+      "feature2": "أمان مضمون",
+      "feature3": "دعم متخصص"
+    }
+  },
+  "dashboard": "لوحة التحكم",
+  "phone": "الهاتف",
+  "email": "البريد الإلكتروني",
+  "support": "الدعم",
+  "faq": "الأسئلة الشائعة",
+  "news": "الأخبار",
+  "facebook": "فيسبوك",
+  "twitter": "تويتر",
+  "instagram": "انستجرام",
+  "linkedin": "لينكد إن",
+  "my account": "حسابي",
+  "log out": "تسجيل الخروج",
+  "logout_success_message": "تم تسجيل الخروج بنجاح",
+  "logout_error_message": "حدث خطأ أثناء تسجيل الخروج. يرجى المحاولة مرة أخرى.",
+  "language": "اللغة",
+  "riyadh": "الرياض",
+  "saudi_arabia": "المملكة العربية السعودية",
+  "services": "الخدمات",
+  "location": "الموقع",
+  "ticker": {
+    "message": "أكبر منصة في الخليج لتقديم افضل فرص الإستثمار",
+    "subtitle": "انضم إلى آلاف المستثمرين الناجحين اليوم"
+  },
+  "footer": {
+    "followUs": "تابعنا على",
+    "quickLinks": "روابط سريعة",
+    "importantLinks": "روابط هامة",
+    "aboutUs": "عن عليان",
+    "services": "الخدمات",
+    "privacy": "سياسة الخصوصية",
+    "faq": "الأسئلة الشائعة",
+    "contactUs": "تواصل معنا",
+    "phone": "الهاتف",
+    "email": "البريد الإلكتروني",
+    "downloadApp": "روابط تحميل التطبيق",
+    "downloadFrom": "حمله الآن مجاناً",
+    "socialMedia": "وسائل التواصل الاجتماعي",
+    "investors": "شراء رصيد",
+    "membership": "سجل عضويتك",
+    "businessRecord": "سابقة الأعمال",
+    "termsConditions": "الشروط و الأحكام",
+    "policies": "السياسات",
+    "investorsSupport": "خبار المستثمرين",
+    "memberRegistration": "تسجيل عضو",
+    "newsletter": {
+      "title": "اشترك في النشرة الإخبارية",
+      "description": "احصل على آخر الأخبار والتحديثات",
+      "namePlaceholder": "اسمك الكامل",
+      "emailPlaceholder": "بريدك الإلكتروني",
+      "subscribe": "اشترك",
+      "fillFields": "يرجى ملء جميع الحقول",
+      "subscribeSuccess": "تم الاشتراك بنجاح",
+      "subscribeError": "حدث خطأ في الاشتراك"
+    },
+    "terms": "الشروط والأحكام",
+    "cookies": "سياسة الكوكيز",
+    "companyDescription": "منصة استثمار متطورة تساعدك على تحقيق أهدافك المالية بأمان وثقة",
+    "copyright": "© {year} العليان - جميع الحقوق محفوظة",
+    "allRightsReserved": "جميع الحقوق محفوظة"
+  },
+  "notifications": {
+    "title": "التنبيهات",
+    "description": "يوجد منصة الرسم والخط العربي في الوطن العربي حيث العمل في مجال التطبيقات لما لها علاقة مستمرة"
+  },
+  "aboutUs": {
+    "title": "من نحن",
+    "description": "تعرف على شركة العليان ورؤيتنا في تقديم أفضل الخدمات الاستثمارية",
+    "cta": {
+      "title": "هل تريد معرفة المزيد؟",
+      "description": "تواصل معنا اليوم واكتشف كيف يمكننا مساعدتك في تحقيق أهدافك الاستثمارية",
+      "button": "تواصل معنا"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "تسجيل الدخول",
+      "description": "فضلا أدخل بياناتك للتسجيل لحساب عليان",
+      "passwordPlaceholder": "كلمة المرور",
+      "loginButton": "دخول",
+      "rememberMe": "تذكرني",
+      "forgotPassword": "نسيت كلمة المرور !",
+      "createAccount": "تسجيل حساب جديد"
+    },
+    "signup": {
+      "title": "تسجيل حساب جديد",
+      "titleStep4": "استكمل تسجيل بيانات حسابك",
+      "verificationTitle": "كود التحقق من الصحة",
+      "passwordTitle": "كلمة مرور الحساب",
+      "description": "إملا بيانات التسجيل لانشاء حساب جديد",
+      "verificationDescription": "أدخل الكود المرسل للرقم ",
+      "passwordDescription": "أدخل كلمة المرور لحسابك الجديد",
+      "finalDescription": "استكمل تسجيل بيانات حسابك",
+      "usernamePlaceholder": "إسم المستخدم",
+      "emailPlaceholder": "البريد الإكتروني",
+      "agreeText": "بتأكيد بياناتك فإنك توافق على جميع",
+      "termsLink": "الشروط والأحكام",
+      "and": "و",
+      "privacyLink": "سياسة الاستخدام",
+      "nextButton": "التالي",
+      "confirmButton": "تأكيد",
+      "editNumber": "تعديل الرقم",
+      "resendAfter": "إعادة الإرسال بعد",
+      "seconds": "ثانية",
+      "resendCode": "إعادة إرسال الكود",
+      "newPasswordPlaceholder": "ادخل كلمة المرور الجديدة ",
+      "confirmPasswordPlaceholder": "أعد إدخال  كلمة المرور الجديدة ",
+      "completeAccountButton": "أكمل بيانات الحساب",
+      "userType": "نوع المستخدم",
+      "investor": "مستثمر",
+      "advertiser": "معلن",
+      "arabicNamePlaceholder": "إسم كاملا بالعربي",
+      "englishNamePlaceholder": "إسم كاملا بالإنجليزي",
+      "whatsappPlaceholder": "رقم الوتس اب",
+      "countryPlaceholder": "الدولة",
+      "cityPlaceholder": "المنطقة",
+      "commercialNumberPlaceholder": "رقم السجل التجاري",
+      "commercialImagePlaceholder": "صورة السجل التجاري",
+      "uploadImage": "رفع صورة",
+      "delete": "مسح",
+      "taxNumberPlaceholder": "رقم السجل الضريبي",
+      "investmentCapitalPlaceholder": "رأس مال الاستثمار",
+      "requestTypePlaceholder": "نوع الطلب",
+      "activityTypePlaceholder": "أنواع النشاط المهتم بها",
+      "profileImage": "الصورة الشخصية",
+      "chooseImage": "اختر صورة",
+      "deleteImage": "حذف",
+      "saveButton": "حفظ",
+      "typeOne": "نوع واحد",
+      "typeTwo": "نوع اتنين"
+    },
+    "forgotPassword": {
+      "title": "نسيت كلمة المرور",
+      "verificationTitle": "كود التحقق من الصحة",
+      "newPasswordTitle": "كلمة المرو الجديدة",
+      "description": "ادخل رقم الجوال المسجل في الحساب ",
+      "verificationDescription": "أدخل الكود المرسل للرقم ",
+      "newPasswordDescription": "ادخل كلمة المرور الجديدة",
+      "sendCodeButton": "إرسل الكود",
+      "confirmButton": "تأكيد",
+      "editNumber": "تعديل الرقم",
+      "resendAfter": "إعادة الإرسال بعد",
+      "seconds": "ثانية",
+      "resendCode": "إعادة إرسال الكود",
+      "newPasswordPlaceholder": "ادخل كلمة المرور الجديدة ",
+      "confirmPasswordPlaceholder": "أعد إدخال  كلمة المرور الجديدة "
+    },
+    "phoneNumber": {
+      "placeholder": "رقم الجوال"
+    },
+    "errors": {
+      "fillAllFields": "برجاء ادخال كل البيانات",
+      "enterCode": "برجاء ادخال الكود المرسل",
+      "passwordMismatch": "الكلمتان غير متطابقين",
+      "enterPassword": "برجاء ادخال كلمة المرور وتاكيدها"
+    },
+    "language": {
+      "arabic": "العربية",
+      "english": "English"
+    }
+  },
+  "noData": "لا يوجد محتوي لعرضه",
+  "investmentDetails": {
+    "retry": "إعادة المحاولة",
+    "opportunityNumber": "رقم الفرصة:",
+    "opportunityTitle": "عنوان الفرصة",
+    "publishDate": "تاريخ النشر",
+    "opportunityEndDate": "تاريخ إنتهاء الفرصة",
+    "investmentAmount": "مبلغ الإستثمار",
+    "currency": "رس",
+    "projectDetails": "تفاصيل المشروع و الفرصة",
+    "noDetailsAvailable": "لا توجد تفاصيل متاحة",
+    "opportunityAdvantages": "مميزات الفرصة والمشروع",
+    "noAdvantagesSpecified": "لا توجد مميزات محددة",
+    "country": "الدولة",
+    "city": "المدينة",
+    "activityType": "نوع النشاط",
+    "requestType": "نوع الطلب",
+    "investmentCurrency": "عملة الإستثمار",
+    "totalProjectValue": "اجمالي قيمة المشروع",
+    "investmentValue": "قيمة الإستثمار",
+    "expectedProfitPercentage": "نسبة الأرباح المتوقعة سنويا",
+    "expectedAnnualProfits": "الأرباح المتوقعة سنويا",
+    "advertiserDetails": "تفاصيل المعلن",
+    "advertiser": "المعلن",
+    "socialMedia": "وسائل التواصل الإجتماعي",
+    "contactOpportunityOwner": "تواصل مع صاحب الفرصه",
+    "similarOpportunities": "فرص إستثمارية مشابهة",
+    "noSimilarOpportunities": "لا توجد فرص مشابهة متاحة حالياً",
+    "contactRequestSent": "تم إرسال طلب التواصل",
+    "requestExecutedSuccessfully": "تم تنفيذ الطلب بنجاح",
+    "contactRequestFailed": "فشل في إرسال طلب التواصل",
+    "unexpectedError": "حدث خطأ غير متوقع",
+    "investmentOpportunity": "فرصة استثمارية",
+    "opportunityDescription": "وصف الفرصة",
+    "advertisement": "إعلان"
+  },
+  "profile": {
+    "personalData": "البيانات الشخصية",
+    "wallet": "المحفظة",
+    "opportunities": "الفرص",
+    "plans": "الباقات",
+    "myAdvertisements": "إعلاناتي",
+    "changeName": "تغيير الإسم",
+    "changeNameDescription": "قم بتغيير إسم الحساب",
+    "arabicName": "الإسم باللغة العربية",
+    "englishName": "الإسم باللغة الإنجليزية",
+    "firstName": "الإسم الأول",
+    "lastName": "الإسم الأخير",
+    "saveChanges": "حفظ التغيير",
+    "cancel": "إلغاء",
+    "changeLocation": "تغيير الموقع",
+    "changeLocationDescription": "قم بتغيير الموقع المسجل بالحساب حسب نطاق تواجدك, سوف تؤثر النتائج على الفرص المتاحة",
+    "selectCountry": "اختار دولة",
+    "selectCity": "اختار مدينة",
+    "pleaseSelectCountry": "يرجى اختيار دولة",
+    "locationUpdatedSuccessfully": "تم تحديث الموقع بنجاح",
+    "failedToLoadCountries": "فشل في تحميل قائمة الدول",
+    "errorLoadingCountries": "حدث خطأ أثناء تحميل قائمة الدول",
+    "failedToUpdateLocation": "فشل في تحديث الموقع",
+    "errorUpdatingLocation": "حدث خطأ أثناء تحديث الموقع",
+    "nameUpdatedSuccessfully": "تم تحديث الإسم بنجاح",
+    "failedToSendMessage": "فشل في إرسال الرسالة"
+  },
+  "wallet": {
+    "failedToLoadTransactions": "فشل في تحميل المعاملات",
+    "errorLoadingTransactions": "حدث خطأ في تحميل المعاملات",
+    "withdraw": "سحب",
+    "deposit": "إيداع",
+    "notSpecified": "غير محدد"
+  },
+  "opportunities": {
+    "viewMore": "شاهد المزيد",
+    "shares": "مشاركة",
+    "likes": "اعجاب",
+    "profits": "أرباح"
+  },
+  "requests": {
+    "rejected": "مرفوض",
+    "accepted": "مقبول",
+    "pending": "معلق",
+    "opportunity": "الفرصة:",
+    "description": "الوصف:",
+    "message": "الرسالة:",
+    "accept": "قبول",
+    "reject": "رفض",
+    "chat": "الدردشة",
+    "rejected": "تم الرفض"
+  },
+  "profileManagement": {
+    "areYouSureDelete": "هل انت متاكد من رغبتك في حذف هذه ال",
+    "yesDelete": "نعم اريد الحذف",
+    "goBack": "الرجوع",
+    "advertisement": "اعلان",
+    "opportunity": "فرصة",
+    "view": "عرض ال",
+    "edit": "تعديل ال",
+    "delete": "حذف ال",
+    "deletedSuccessfully": "تم حذف ال",
+    "failedToDelete": "فشل في حذف ال",
+    "unexpectedError": "حدث خطأ غير متوقع"
+  },
+  "homePage": {
+    "externalAdvertisements": "الاعلانات الخارجية",
+    "advisorsSuggest": "يقترح مستشارينا الفرص التالية للعديد من العوامل الإستثمارية",
+    "viewMore": "شاهد المزيد",
+    "advertisement": "إعلان",
+    "ourPartners": "سابقة أعمالنا وشركائنا.",
+    "weWorkWithBest": "نعمل مع أفضل الشركات والعلامات التجارية في السوق لتقديم أفضل الخدمات لعملائنا",
+    "loading": "جاري التحميل..."
+  },
+  "navbar": {
+    "advertisements": "اعلانات",
+    "newNotification": "إشعار جديد",
+    "youHaveNewNotification": "لديك إشعار جديد"
+  },
+  
+  "filters": {
+    "latest": "الأحدث",
+    "oldest": "الأقدم",
+    "priceHighToLow": "السعر من الأعلى للأقل",
+    "priceLowToHigh": "السعر من الأقل للأعلى",
+    "selectCountry": "اختار دولة",
+    "activityType": "نوع النشاط",
+    "requestType": "نوع الطلب",
+    "investmentAmountFrom": "مبلغ الإستثمار من",
+    "investmentAmountTo": "مبلغ الاستثمار إلى",
+    "sortBy": "ترتيب حسب"
+  },
+  "errors": {
+    "loadingData": "حدث خطأ في تحميل البيانات",
+    "loadingInvestments": "حدث خطأ في تحميل الاستثمارات",
+    "loadingAdvertisements": "حدث خطأ في تحميل الإعلانات"
+  },
+  "loading": {
+    "searchOptions": "جاري تحميل خيارات البحث..."
+  },
+  "investmentOpportunities": {
+    "title": "فرص الإستثمار",
+    "subtitle": "إبدأ البحث الآن عن فرص الإستثمار حسب رأس مالك ورغبتك و قدراتك",
+    "searchTitle": "بحث في الفرص الإستثمارية",
+    "noOpportunities": "لا توجد فرص استثمارية متاحة حالياً",
+    "tryDifferentCriteria": "جرب تغيير معايير البحث"
+  },
+  "advertisements": {
+    "title": "الإعلانات",
+    "subtitle": "إبدأ البحث الآن عن الإعلانات حسب رأس مالك ورغبتك و قدراتك",
+    "searchTitle": "بحث في الإعلانات",
+    "noAdvertisements": "لا توجد إعلانات متاحة حالياً",
+    "tryDifferentCriteria": "جرب تغيير معايير البحث"
+  },
+  "contactUs": {
+    "title": "تواصل معنا",
+    "subtitle": "شروط وأحكام استخدام منصة العليان للاستثمار",
+    "helpTitle": "هل تريد مساعدة ؟",
+    "helpDescription": "نحن هنا من أجلك ، ادخل بياناتك و استفسارك او شكوتك و سنتواصل معاك في اسرع وقت",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "phone": "رقم الهاتف",
+    "subject": "موضوع الرسالة",
+    "message": "محتوى الرسالة",
+    "sending": "جاري الإرسال...",
+    "send": "إرسال",
+    "followUs": "تابعنا على",
+    "warning": "تحذير",
+    "fillAllFields": "يرجى ملء جميع الحقول المطلوبة",
+    "success": "تم الإرسال بنجاح",
+    "successMessage": "تم إرسال رسالتك بنجاح، سنتواصل معك قريباً",
+    "error": "خطأ",
+    "errorMessage": "حدث خطأ أثناء إرسال الرسالة، يرجى المحاولة مرة أخرى"
+  },
+  "terms": {
+    "title": "الشروط والأحكام",
+    "subtitle": "شروط وأحكام استخدام منصة العليان للاستثمار",
+    "retry": "إعادة المحاولة",
+    "tryAgain": "يرجى المحاولة مرة أخرى أو تحديث الصفحة"
+  },
+  "policy": {
+    "title": "سياسة الخصوصية",
+    "subtitle": "سياسة الخصوصية وحماية البيانات في منصة العليان",
+    "retry": "إعادة المحاولة",
+    "tryAgain": "يرجى المحاولة مرة أخرى أو تحديث الصفحة"
+  }
+}

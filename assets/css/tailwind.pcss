@@ -1,0 +1,22 @@
+@layer tailwind-base {
+  @tailwind base;
+}
+
+@layer tailwind-utilities {
+  /* @tailwind components; */
+  @tailwind utilities;
+}
+
+@layer {
+  .h-inherit {
+    height: inherit;
+  }
+  .h-fill-available {
+    height: -webkit-fill-available;
+    height: -moz-fill-available;
+  }
+  .text-fill-color-transparent {
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+  }
+}

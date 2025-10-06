@@ -1,0 +1,128 @@
+@font-face {
+    font-family: AbdElRadyPro;
+    src: url(../fonts/AbdElRadyProRegular.otf);
+    font-weight: normal;
+}
+/* @font-face {
+    font-family: AbdElRadyPro;
+    src: url(/fonts/AbdElRadyPro.otf);
+  } */
+
+body,
+* {
+    font-family: AbdElRadyPro !important;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+.shape-hero {
+    background: #fff;
+    position: relative;
+    z-index: 2;
+    border-radius: 25px;
+    padding: 30px;
+    /* box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);  */
+}
+@media screen and (min-width: 992px) {
+    .shape-hero {
+        margin-top: -100px;
+    }
+}
+input::placeholder {
+    font-weight: lighter !important;
+    color: #ccc !important;
+    font-size: 12px !important;
+}
+.heroCategory {
+    margin-inline-start: 120px;
+    margin-bottom: -10px;
+    display: block;
+    width: 100px;
+    text-align: center;
+}
+.p-carousel-indicator-button {
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50%;
+}
+
+.p-message-content {
+    justify-content: center;
+}
+
+/* .complaint_box option{
+  font-weight: lighter !important;
+color: #ccc !important;
+font-size: 12px !important;
+} */
+.complaint_box .p-select-label.p-placeholder {
+    font-weight: lighter !important;
+    color: #ccc !important;
+    font-size: 12px !important;
+}
+.p-drawer {
+    background-color: #fff !important;
+    /* background-image: url("/media/imgs/shape.png"),
+        url("/media/imgs/shapebottom.png") !important;
+    background-position: top left, bottom right !important;
+    background-repeat: no-repeat, no-repeat !important;
+    background-size: 50% !important; */
+}
+.p-drawer-header {
+    padding: 0 !important;
+    padding-bottom: 10px !important;
+}
+.p-button-text.p-button-secondary {
+    color: #fff !important;
+}
+@media screen and (max-width: 992px) {
+    .authLayout {
+        flex-direction: column-reverse !important;
+    }
+    .auth-info {
+        order: -1;
+        height: 100% !important;
+    }
+    .auth-shape {
+        background-image: url(/media/imgs/shape.png),
+            url(/media/imgs/shapebottom.png);
+        background-position: top left, bottom right;
+        background-repeat: no-repeat, no-repeat;
+        background-color: #039653;
+        height: 15vh !important;
+        background-size: 50% !important;
+        background-image: unset !important;
+        background-image: url(/media/imgs/shape.png) !important;
+    }
+    .auth-shape .iconAuth {
+        display: none;
+    }
+    .auth-info {
+        padding: 15px !important;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .sm-hide {
+        display: none;
+    }
+    .justify-small {
+        justify-content: end;
+    }
+}
+.p-carousel-content .p-button.p-component.p-button-icon-only {
+    color: #333 !important;
+}
+
+.p-dialog-header-actions .p-button-icon-onl.p-dialog-close-button {
+    color: #fff !important;
+    background-color: crimson !important;
+}
+.p-datepicker-header .p-button-text.p-button-secondary {
+    color: #333 !important;
+}
+.p-datepicker-panel {
+    right: auto !important;
+    left: 20% !important;
+}

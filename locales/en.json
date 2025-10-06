@@ -1,0 +1,576 @@
+{
+  "APP_NAME": "Olyan",
+  "APP_CURRENCY": "SAR",
+  "APP_CURRENCY_SHORT": "S.R",
+  "APP_Loading": "Loading the app please wait",
+  "titles": {},
+  "labels": {},
+  "placeholders": {},
+  "buttons": {},
+  "routes": {},
+  "home": "Home",
+  "about": "About Olyan",
+  "investment_opportunities": "Investment Opportunities",
+  "who_are_we": "Who Are We",
+  "contact_us": "Contact Us",
+  "login": "Login",
+  "common": {
+    "learnMore": "Learn More",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "search": "Search",
+    "reset": "Reset",
+    "retry": "Retry"
+  },
+  "meta": {
+    "homepage": {
+      "title": "Olyan - Smart Investment Platform",
+      "description": "Advanced investment platform providing the best financial and investment solutions for clients"
+    }
+  },
+  "hero": {
+    "badge": "Latest Platform in the Gulf",
+    "title": "To Provide The Best Investment Opportunities",
+    "subtitle": "Investment papers, financing, investment and sales",
+    "description": "Advanced investment platform that helps you achieve your financial goals safely and confidently",
+    "primaryButton": "Find Your Way",
+    "secondaryButton": "Start With Us Now",
+    "adTitle": "Advertisement Title",
+    "adDescription": "We recommend the Arabic calligraphy and writing platform in the Arab world where work in the field of applications has a continuous relationship with life progress",
+    "adButton": "Start Now"
+  },
+  "services": {
+    "badge": "Our Services",
+    "title": "Best Investment Opportunities",
+    "description": "We provide you with a diverse range of advanced investment services",
+    "viewAll": "View All",
+    "items": {
+      "trading": {
+        "title": "Smart Trading",
+        "description": "Trade stocks and currencies with advanced tools"
+      },
+      "security": {
+        "title": "Advanced Security",
+        "description": "Protect your investments with the highest security standards"
+      },
+      "consultation": {
+        "title": "Financial Consultation",
+        "description": "Get advice from investment experts"
+      },
+      "investment": {
+        "title": "Investment Management",
+        "description": "Manage your investment portfolio with high efficiency"
+      }
+    }
+  },
+  "features": {
+    "badge": "Features",
+    "title": "Why Choose Olyan?",
+    "description": "We provide you with the best technologies and tools to manage your investments",
+    "getStarted": "Get Started",
+    "dashboard": {
+      "title": "Dashboard",
+      "totalValue": "Total Value",
+      "growth": "Growth"
+    },
+    "notifications": {
+      "success": "Transaction completed successfully",
+      "time": "5 minutes ago",
+      "alert": "New investment alert",
+      "now": "Now"
+    },
+    "items": {
+      "security": {
+        "title": "Advanced Security",
+        "description": "Comprehensive protection for your investments and personal data"
+      },
+      "performance": {
+        "title": "Fast Performance",
+        "description": "Fast and reliable platform for executing transactions instantly"
+      },
+      "support": {
+        "title": "24/7 Support",
+        "description": "Specialized support team available around the clock"
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "Client Reviews",
+    "title": "What Our Clients Say",
+    "description": "Real experiences from our clients who achieved success with our platform",
+    "trustedBy": "Trusted by over 10,000 clients",
+    "items": {
+      "testimonial1": {
+        "text": "Amazing platform that helped me achieve my investment goals. The interface is easy to use and the support is excellent."
+      },
+      "testimonial2": {
+        "text": "The best investment platform I've used. Security and transparency are at their highest levels."
+      },
+      "testimonial3": {
+        "text": "Excellent customer service and advanced analysis tools. I highly recommend it."
+      }
+    }
+  },
+  "investment": {
+    "badge": "Investment Opportunities",
+    "title": "Latest Investment Opportunities",
+    "subtitle": "We provide you with the best diverse investment opportunities with the highest standards of security and transparency to achieve your financial goals",
+    "viewAll": "View More",
+    "cards": {
+      "card1": {
+        "title": "Investment Opportunity Title",
+        "description": "We recommend the Arabic calligraphy and writing platform in the Arab world where work in the field of applications has a continuous relationship",
+        "category": "Real Estate & Sales",
+        "button": "Real Estate & Sales"
+      },
+      "card2": {
+        "title": "Investment Opportunity Title",
+        "description": "We recommend the Arabic calligraphy and writing platform in the Arab world where work in the field of applications has a continuous relationship",
+        "category": "Technology & IT",
+        "button": "Technology & IT"
+      },
+      "card3": {
+        "title": "Investment Opportunity Title",
+        "description": "We recommend the Arabic calligraphy and writing platform in the Arab world where work in the field of applications has a continuous relationship",
+        "category": "Renewable Energy",
+        "button": "Renewable Energy"
+      },
+      "card4": {
+        "title": "Investment Opportunity Title",
+        "description": "We recommend the Arabic calligraphy and writing platform in the Arab world where work in the field of applications has a continuous relationship",
+        "category": "FinTech",
+        "button": "FinTech"
+      }
+    }
+  },
+  "suggested": {
+    "title": "Suggested Opportunities",
+    "subtitle": "Our advisors suggest the following opportunities for various investment factors",
+    "viewAll": "Manage Investment Opportunity",
+    "cards": {
+      "card1": {
+        "title": "Investment Opportunity Title",
+        "description": "Typography enthusiasts know this well, in fact, all professions that deal with the world of communications have a continuous relationship with these words",
+        "category": "Suggested Opportunities",
+        "button": "Real Estate & Sales"
+      },
+      "card2": {
+        "title": "Investment Opportunity Title",
+        "description": "Typography enthusiasts know this well, in fact, all professions that deal with the world of communications have a continuous relationship with these words",
+        "category": "Suggested Opportunities",
+        "button": "Technology & IT"
+      },
+      "card3": {
+        "title": "Investment Opportunity Title",
+        "description": "Typography enthusiasts know this well, in fact, all professions that deal with the world of communications have a continuous relationship with these words",
+        "category": "Suggested Opportunities",
+        "button": "Renewable Energy"
+      },
+      "card4": {
+        "title": "Investment Opportunity Title",
+        "description": "Typography enthusiasts know this well, in fact, all professions that deal with the world of communications have a continuous relationship with these words",
+        "category": "Suggested Opportunities",
+        "button": "FinTech"
+      }
+    }
+  },
+  "slider": {
+    "title": "Investment Opportunities",
+    "subtitle": "We have investments in all investment opportunities that deal with these fields and we provide services and products",
+    "viewAll": "Search for Investment Opportunities",
+    "cards": {
+      "card1": {
+        "title": "Service Title",
+        "description": "Typography enthusiasts know this well, in fact, all professions that deal with the world of communications have a continuous relationship with these words",
+        "category": "Service Title",
+        "button": "Service Title"
+      },
+      "card2": {
+        "title": "Service Title",
+        "description": "Typography enthusiasts know this well, in fact, all professions that deal with the world of communications have a continuous relationship with these words",
+        "category": "Service Title",
+        "button": "Service Title"
+      },
+      "card3": {
+        "title": "Service Title",
+        "description": "Typography enthusiasts know this well, in fact, all professions that deal with the world of communications have a continuous relationship with these words",
+        "category": "Service Title",
+        "button": "Service Title"
+      },
+      "card4": {
+        "title": "Service Title",
+        "description": "Typography enthusiasts know this well, in fact, all professions that deal with the world of communications have a continuous relationship with these words",
+        "category": "Service Title",
+        "button": "Service Title"
+      },
+      "card5": {
+        "title": "Service Title",
+        "description": "Typography enthusiasts know this well, in fact, all professions that deal with the world of communications have a continuous relationship with these words",
+        "category": "Service Title",
+        "button": "Service Title"
+      },
+      "card6": {
+        "title": "Service Title",
+        "description": "Typography enthusiasts know this well, in fact, all professions that deal with the world of communications have a continuous relationship with these words",
+        "category": "Service Title",
+        "button": "Service Title"
+      }
+    }
+  },
+  "cta": {
+    "badge": "Start Today",
+    "title": "Are You Ready to Start",
+    "highlight": "Your Investment Journey?",
+    "description": "Join thousands of investors who are making profits with Olyan platform",
+    "primaryButton": "Create Free Account",
+    "secondaryButton": "Talk to Expert",
+    "features": {
+      "feature1": "Free Start",
+      "feature2": "Guaranteed Security",
+      "feature3": "Specialized Support"
+    }
+  },
+  "dashboard": "Dashboard",
+  "phone": "Phone",
+  "email": "Email",
+  "support": "Support",
+  "faq": "FAQ",
+  "news": "News",
+  "facebook": "Facebook",
+  "twitter": "Twitter",
+  "instagram": "Instagram",
+  "linkedin": "LinkedIn",
+  "my account": "My Account",
+  "log out": "Log Out",
+  "logout_success_message": "You have been logged out successfully",
+  "logout_error_message": "An error occurred while logging out. Please try again.",
+  "language": "Language",
+  "riyadh": "Riyadh",
+  "saudi_arabia": "Saudi Arabia",
+  "services": "Services",
+  "location": "Location",
+  "ticker": {
+    "message": "The largest platform in the Gulf to provide the best investment opportunities",
+    "subtitle": "Join thousands of successful investors today"
+  },
+  "footer": {
+    "followUs": "Follow Us",
+    "quickLinks": "Quick Links",
+    "importantLinks": "Important Links",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "privacy": "Privacy Policy",
+    "faq": "FAQ",
+    "contactUs": "Contact Us",
+    "phone": "Phone",
+    "email": "Email",
+    "downloadApp": "Download App",
+    "downloadFrom": "Download from",
+    "socialMedia": "Social Media",
+    "investors": "Investors",
+    "membership": "Membership",
+    "businessRecord": "Business Record",
+    "termsConditions": "Terms & Conditions",
+    "policies": "Policies",
+    "investorsSupport": "Investor Support",
+    "memberRegistration": "Member Registration",
+    "newsletter": {
+      "title": "Subscribe to Newsletter",
+      "description": "Get the latest news and updates",
+      "namePlaceholder": "Your Full Name",
+      "emailPlaceholder": "Your Email",
+      "subscribe": "Subscribe",
+      "fillFields": "Please fill in all fields",
+      "subscribeSuccess": "Successfully subscribed to newsletter",
+      "subscribeError": "An error occurred during subscription"
+    },
+    "terms": "Terms & Conditions",
+    "cookies": "Cookie Policy",
+    "companyDescription": "Advanced investment platform that helps you achieve your financial goals safely and confidently",
+    "copyright": "© {year} Olyan - All Rights Reserved",
+    "allRightsReserved": "All Rights Reserved"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "description": "Stay updated with all your important notifications and updates from our platform"
+  },
+  "aboutUs": {
+    "title": "About Us",
+    "description": "Learn about Al-Alyan company and our vision in providing the best investment services",
+    "cta": {
+      "title": "Want to Learn More?",
+      "description": "Contact us today and discover how we can help you achieve your investment goals",
+      "button": "Contact Us"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "description": "Please enter your details to login to your Olyan account",
+      "passwordPlaceholder": "Password",
+      "loginButton": "Login",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password !",
+      "createAccount": "Create new account"
+    },
+    "signup": {
+      "title": "Create new account",
+      "titleStep4": "Create new account",
+      "verificationTitle": "Verification code",
+      "passwordTitle": "Account password",
+      "description": "Fill in the registration details to create a new account",
+      "verificationDescription": "Enter the code sent to number ",
+      "passwordDescription": "Enter the password for your new account",
+      "finalDescription": "Fill in the registration details to Complete your new account",
+      "usernamePlaceholder": "Username",
+      "emailPlaceholder": "Email",
+      "agreeText": "By confirming your data, you agree to all",
+      "termsLink": "Terms and Conditions",
+      "and": "and",
+      "privacyLink": "Privacy Policy",
+      "nextButton": "Next",
+      "confirmButton": "Confirm",
+      "editNumber": "Edit number",
+      "resendAfter": "Resend after",
+      "seconds": "seconds",
+      "resendCode": "Resend code",
+      "newPasswordPlaceholder": "Enter new password",
+      "confirmPasswordPlaceholder": "Re-enter new password",
+      "completeAccountButton": "Complete account details",
+      "userType": "User type",
+      "investor": "Investor",
+      "advertiser": "Advertiser",
+      "arabicNamePlaceholder": "Full name in Arabic",
+      "englishNamePlaceholder": "Full name in English",
+      "whatsappPlaceholder": "WhatsApp number",
+      "countryPlaceholder": "Country",
+      "cityPlaceholder": "City/Region",
+      "commercialNumberPlaceholder": "Commercial registration number",
+      "commercialImagePlaceholder": "Commercial registration image",
+      "uploadImage": "Upload image",
+      "delete": "Delete",
+      "taxNumberPlaceholder": "Tax registration number",
+      "investmentCapitalPlaceholder": "Investment capital",
+      "requestTypePlaceholder": "Request type",
+      "activityTypePlaceholder": "Activity types of interest",
+      "profileImage": "Profile picture",
+      "chooseImage": "Choose image",
+      "deleteImage": "Delete",
+      "saveButton": "Save",
+      "typeOne": "Type one",
+      "typeTwo": "Type two"
+    },
+    "forgotPassword": {
+      "title": "Forgot password",
+      "verificationTitle": "Verification code",
+      "newPasswordTitle": "New password",
+      "description": "Enter the mobile number registered in the account",
+      "verificationDescription": "Enter the code sent to number ",
+      "newPasswordDescription": "Enter the new password",
+      "sendCodeButton": "Send code",
+      "confirmButton": "Confirm",
+      "editNumber": "Edit number",
+      "resendAfter": "Resend after",
+      "seconds": "seconds",
+      "resendCode": "Resend code",
+      "newPasswordPlaceholder": "Enter new password",
+      "confirmPasswordPlaceholder": "Re-enter new password"
+    },
+    "phoneNumber": {
+      "placeholder": "Mobile number"
+    },
+    "errors": {
+      "fillAllFields": "Please enter all data",
+      "enterCode": "Please enter the sent code",
+      "passwordMismatch": "Passwords do not match",
+      "enterPassword": "Please enter password and confirm it"
+    },
+    "language": {
+      "arabic": "العربية",
+      "english": "English"
+    }
+  },
+  "noData": "No content to display",
+  "investmentDetails": {
+    "retry": "Retry",
+    "opportunityNumber": "Opportunity Number:",
+    "opportunityTitle": "Opportunity Title",
+    "publishDate": "Publish Date",
+    "opportunityEndDate": "Opportunity End Date",
+    "investmentAmount": "Investment Amount",
+    "currency": "SAR",
+    "projectDetails": "Project and Opportunity Details",
+    "noDetailsAvailable": "No details available",
+    "opportunityAdvantages": "Opportunity and Project Advantages",
+    "noAdvantagesSpecified": "No specific advantages",
+    "country": "Country",
+    "city": "City",
+    "activityType": "Activity Type",
+    "requestType": "Request Type",
+    "investmentCurrency": "Investment Currency",
+    "totalProjectValue": "Total Project Value",
+    "investmentValue": "Investment Value",
+    "expectedProfitPercentage": "Expected Annual Profit Percentage",
+    "expectedAnnualProfits": "Expected Annual Profits",
+    "advertiserDetails": "Advertiser Details",
+    "advertiser": "Advertiser",
+    "socialMedia": "Social Media",
+    "contactOpportunityOwner": "Contact Opportunity Owner",
+    "similarOpportunities": "Similar Investment Opportunities",
+    "noSimilarOpportunities": "No similar opportunities available at the moment",
+    "contactRequestSent": "Contact request sent",
+    "requestExecutedSuccessfully": "Request executed successfully",
+    "contactRequestFailed": "Failed to send contact request",
+    "unexpectedError": "An unexpected error occurred",
+    "investmentOpportunity": "Investment Opportunity",
+    "opportunityDescription": "Opportunity Description",
+    "advertisement": "Advertisement"
+  },
+  "profile": {
+    "personalData": "Personal Data",
+    "wallet": "Wallet",
+    "opportunities": "Opportunities",
+    "plans": "Plans",
+    "myAdvertisements": "My Advertisements",
+    "changeName": "Change Name",
+    "changeNameDescription": "Change account name",
+    "arabicName": "Name in Arabic",
+    "englishName": "Name in English",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "saveChanges": "Save Changes",
+    "cancel": "Cancel",
+    "changeLocation": "Change Location",
+    "changeLocationDescription": "Change the location registered in the account according to your scope of presence, results will affect available opportunities",
+    "selectCountry": "Select Country",
+    "selectCity": "Select City",
+    "pleaseSelectCountry": "Please select a country",
+    "locationUpdatedSuccessfully": "Location updated successfully",
+    "failedToLoadCountries": "Failed to load countries list",
+    "errorLoadingCountries": "Error occurred while loading countries list",
+    "failedToUpdateLocation": "Failed to update location",
+    "errorUpdatingLocation": "Error occurred while updating location",
+    "nameUpdatedSuccessfully": "Name updated successfully",
+    "failedToSendMessage": "Failed to send message"
+  },
+  "wallet": {
+    "failedToLoadTransactions": "Failed to load transactions",
+    "errorLoadingTransactions": "Error occurred while loading transactions",
+    "withdraw": "Withdraw",
+    "deposit": "Deposit",
+    "notSpecified": "Not specified"
+  },
+  "opportunities": {
+    "viewMore": "View More",
+    "shares": "shares",
+    "likes": "likes",
+    "profits": "profits"
+  },
+  "requests": {
+    "rejected": "Rejected",
+    "accepted": "Accepted",
+    "pending": "Pending",
+    "opportunity": "Opportunity:",
+    "description": "Description:",
+    "message": "Message:",
+    "accept": "Accept",
+    "reject": "Reject",
+    "chat": "Chat",
+    "rejected": "Rejected"
+  },
+  "profileManagement": {
+    "areYouSureDelete": "Are you sure you want to delete this",
+    "yesDelete": "Yes, I want to delete",
+    "goBack": "Go Back",
+    "advertisement": "Advertisement",
+    "opportunity": "Opportunity",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "deletedSuccessfully": "Deleted successfully",
+    "failedToDelete": "Failed to delete",
+    "unexpectedError": "An unexpected error occurred"
+  },
+  "homePage": {
+    "externalAdvertisements": "External Advertisements",
+    "advisorsSuggest": "Our advisors suggest the following opportunities for various investment factors",
+    "viewMore": "View More",
+    "advertisement": "Advertisement",
+    "ourPartners": "Our Partners and Business Record",
+    "weWorkWithBest": "We work with the best companies and brands in the market to provide the best services to our clients",
+    "loading": "Loading..."
+  },
+  "navbar": {
+    "advertisements": "Advertisements",
+    "newNotification": "New Notification",
+    "youHaveNewNotification": "You have a new notification"
+  },
+  
+  "filters": {
+    "latest": "Latest",
+    "oldest": "Oldest",
+    "priceHighToLow": "Price: High to Low",
+    "priceLowToHigh": "Price: Low to High",
+    "selectCountry": "Select Country",
+    "activityType": "Activity Type",
+    "requestType": "Request Type",
+    "investmentAmountFrom": "Investment Amount From",
+    "investmentAmountTo": "Investment Amount To",
+    "sortBy": "Sort By"
+  },
+  "errors": {
+    "loadingData": "Error loading data",
+    "loadingInvestments": "Error loading investments",
+    "loadingAdvertisements": "Error loading advertisements"
+  },
+  "loading": {
+    "searchOptions": "Loading search options..."
+  },
+  "investmentOpportunities": {
+    "title": "Investment Opportunities",
+    "subtitle": "Start searching now for investment opportunities according to your capital, desires and capabilities",
+    "searchTitle": "Search Investment Opportunities",
+    "noOpportunities": "No investment opportunities available at the moment",
+    "tryDifferentCriteria": "Try changing search criteria"
+  },
+  "advertisements": {
+    "title": "Advertisements",
+    "subtitle": "Start searching now for advertisements according to your capital, desires and capabilities",
+    "searchTitle": "Search Advertisements",
+    "noAdvertisements": "No advertisements available at the moment",
+    "tryDifferentCriteria": "Try changing search criteria"
+  },
+  "contactUs": {
+    "title": "Contact Us",
+    "subtitle": "Terms and conditions for using the Olyan investment platform",
+    "helpTitle": "Do you need help?",
+    "helpDescription": "We are here for you, enter your data and your inquiry or complaint and we will contact you as soon as possible",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "subject": "Message Subject",
+    "message": "Message Content",
+    "sending": "Sending...",
+    "send": "Send",
+    "followUs": "Follow Us",
+    "warning": "Warning",
+    "fillAllFields": "Please fill in all required fields",
+    "success": "Sent Successfully",
+    "successMessage": "Your message has been sent successfully, we will contact you soon",
+    "error": "Error",
+    "errorMessage": "An error occurred while sending the message, please try again"
+  },
+  "terms": {
+    "title": "Terms and Conditions",
+    "subtitle": "Terms and conditions for using the Olyan investment platform",
+    "retry": "Retry",
+    "tryAgain": "Please try again or refresh the page"
+  },
+  "policy": {
+    "title": "Privacy Policy",
+    "subtitle": "Privacy policy and data protection in the Olyan platform",
+    "retry": "Retry",
+    "tryAgain": "Please try again or refresh the page"
+  }
+}
